@@ -1,0 +1,1 @@
+{"categorical_columns": ["name", "location", "rest_type", "dish_liked", "cuisines", "listed_in(type)", "listed_in(city)", "primary_cuisine"], "numeric_columns": ["online_order", "book_table", "rate", "approx_cost(for two people)", "is_vegetarian"]}
